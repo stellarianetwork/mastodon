@@ -8,8 +8,8 @@ on:
       - 'stable-*'
   pull_request:
     branches: *branches
-  schedule:
-    - cron: '22 6 * * 1'
+  # schedule:
+  #   - cron: '22 6 * * 1'
 
 jobs:
   analyze:
